@@ -1,0 +1,48 @@
+:root {
+    font: 16px system-ui, sans-serif;
+    color: #172a3d;
+    background: #f3f6fa;
+}
+
+main {
+    max-width: 39rem;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    background: white;
+    border: 1px solid #d5e0eb;
+    border-radius: .75rem;
+}
+
+h1 { margin: .5rem 0 1.25rem; line-height: 1.15; }
+a { color: #124e7d; }
+nav, form { display: grid; gap: .9rem; }
+form + form { border-top: 1px solid #d5e0eb; margin-top: 1.2rem; padding-top: 1.2rem; }
+nav a { padding: .8rem 1rem; text-decoration: none; background: #edf4fa; border-radius: .4rem; }
+nav a:hover { background: #dcecf8; }
+label:not(.choice) { display: grid; gap: .35rem; }
+.choice { display: block; margin: .45rem 0; }
+.pair { display: grid; gap: .8rem; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); }
+fieldset { margin: 0; border: 1px solid #c1d0dd; border-radius: .4rem; }
+legend { padding: 0 .4rem; }
+
+input:not([type=checkbox]), select, button {
+    box-sizing: border-box;
+    min-width: 0;
+    padding: .6rem .7rem;
+    border: 1px solid #aebfce;
+    border-radius: .35rem;
+    color: inherit;
+    font: inherit;
+    background: white;
+}
+
+button { justify-self: start; color: white; background: #165681; border-color: #165681; cursor: pointer; }
+button:hover { background: #11476c; }
+:focus-visible { outline: 2px solid #196ca4; outline-offset: 3px; }
+.error, .success { padding: .65rem .85rem; border-radius: .35rem; }
+.error { background: #fceee9; color: #822d19; }
+.success { background: #e7f6ed; color: #196237; }
+
+@media (max-width: 39rem) {
+    main { margin: .75rem; padding: 1rem; }
+}
